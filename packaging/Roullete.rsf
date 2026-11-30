@@ -1,0 +1,25 @@
+BasicInfo:
+  Title: Roullete
+  CompanyCode: "00"
+  ProductCode: CTR-P-BBRE
+  ContentType: Application
+  Logo: Homebrew
+
+TitleInfo:
+  UniqueId: 0xF8A53
+  Category: Application
+
+Option:
+  UseOnSD: true
+  FreeProductCode: true
+  MediaFootPadding: false
+  EnableCrypt: false
+  EnableCompress: true
+
+RomFs:
+  RootPath: "$(ROMFS)"
+
+SystemControlInfo:
+  SaveDataSize: 0KB
+  StackSize: 0x40000
+  RemasterVersion: 0
